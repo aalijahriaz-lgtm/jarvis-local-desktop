@@ -1,0 +1,25 @@
+{
+  "framework": null,
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/Jarvis-Local-Desktop.zip",
+      "destination": "https://github.com/aalijahriaz-lgtm/jarvis-local-desktop/archive/refs/heads/main.zip",
+      "permanent": false
+    }
+  ]
+}

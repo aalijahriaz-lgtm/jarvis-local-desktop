@@ -1,0 +1,29 @@
+# Python 3.11 or 3.12, 64-bit Windows. Direct dependencies pinned.
+google-genai==3.12.0
+python-dotenv==1.1.1
+numpy==2.2.6
+sounddevice==0.5.2
+faster-whisper==1.2.1
+SpeechRecognition==3.14.3
+edge-tts==7.2.3
+pygame==2.6.1
+pyttsx3==2.99
+PyAutoGUI==0.9.54
+PyGetWindow==0.0.9
+keyboard==0.13.5
+psutil==7.0.0
+mss==10.0.0
+Pillow==11.3.0
+pyperclip==1.9.0
+Send2Trash==1.8.3
+pycaw==20240210; sys_platform == "win32"
+comtypes==1.4.11; sys_platform == "win32"
+screen-brightness-control==0.24.2
+winrt-Windows.Devices.Radios==4!10.0.28000.3231; sys_platform == "win32"
+winrt-Windows.Foundation==4!10.0.28000.3231; sys_platform == "win32"
+beautifulsoup4==4.13.4
+pypdf==6.1.1
+python-docx==1.2.0
+openpyxl==3.1.5
+# httpx is also required by the Google GenAI SDK; the constraint is compatible.
+httpx==0.28.1

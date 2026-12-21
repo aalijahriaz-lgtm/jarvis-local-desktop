@@ -1,0 +1,14 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+*.log
+memory.txt
+.env.*
+!.env.example
+.netlify/
+.vercel/
+openjarvis-official-installer.ps1
+*.pem
+*.key
+*.zip
